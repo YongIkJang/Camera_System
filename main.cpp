@@ -22,6 +22,19 @@ int main()
     for (std::size_t i = 0; i< size; i++){
     std::cout << i << "번째: " << cameras[i] -> id() << std::endl;
         }
+
+    //5.1 자원문제 해결
+    
+    /*
+    for (std::size_t i = 0; i< size; i++){
+    cameras[i].reset();
+        }
+    이런 방식도 있지만 더 간단하게 이용하는 함수가 존재한다.
+        */
+
+    cameras.clear();
+
+
     // 6. 카메라 관리자 종료
     manager.stop();
 
